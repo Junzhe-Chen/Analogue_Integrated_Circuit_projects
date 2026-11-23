@@ -21,7 +21,7 @@ Design one transistor-level recording channel in GPDK180 using Cadence Virtuoso.
 | CMRR | > 60 dB at 500 Hz in nominal matched simulation |
 | PSRR | > 40 dB at 500 Hz |
 | Input impedance | ≥ 10 MΩ at 500 Hz |
-| Channel current | ≤ 20 µA total quiescent current, including local bias and common-mode circuitry; excludes the LDO and BGR |
+| Channel current | ≤ 200 µA total quiescent current, including local bias and common-mode circuitry; excludes the LDO and BGR |
 | Stability | Phase margin ≥ 45° if feedback is used |
 | Load evaluation | Assess operation with 1-5 pF capacitive loads |
 | Area | Record total capacitance and estimated device/passive area; no layout or fabricated-area requirement |
